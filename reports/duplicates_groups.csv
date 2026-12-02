@@ -1,0 +1,3 @@
+group_id,file,action,hamming_distance_to_keep
+1,2851198725_37b6027625.jpg,keep,0
+1,3050606344_af711c726c.jpg,remove,0

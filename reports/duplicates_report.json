@@ -1,0 +1,44 @@
+{
+  "images_dir": "C:\\Users\\hp\\Desktop\\Text-to-Image Intelligent Search Engine\\data\\raw\\Flicker8k_Dataset",
+  "total_images": 8091,
+  "hash_size": 8,
+  "phash_threshold": 4,
+  "unreadable_files": [],
+  "exact_duplicates": {
+    "sha256_groups": 1,
+    "md5_groups": 1,
+    "redundant_files": 1,
+    "groups": [
+      [
+        "2851198725_37b6027625.jpg",
+        "3050606344_af711c726c.jpg"
+      ]
+    ]
+  },
+  "perceptual_duplicates": {
+    "groups": 1,
+    "redundant_files": 1,
+    "pairs_by_distance": {
+      "0": 1
+    },
+    "details": [
+      {
+        "group_id": 1,
+        "keep": "2851198725_37b6027625.jpg",
+        "remove": [
+          "3050606344_af711c726c.jpg"
+        ],
+        "files": [
+          "2851198725_37b6027625.jpg",
+          "3050606344_af711c726c.jpg"
+        ],
+        "max_distance_to_keep": 0,
+        "distances_to_keep": {
+          "2851198725_37b6027625.jpg": 0,
+          "3050606344_af711c726c.jpg": 0
+        }
+      }
+    ]
+  },
+  "unique_images_after_dedup": 8090
+}
